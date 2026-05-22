@@ -1,0 +1,20 @@
+# Editor / OS
+.DS_Store
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Shellcheck / test artifacts
+/tmp/
+
+# Secrets - never commit API keys or tokens
+*.key
+*.token
+.env
+.env.*
+**/profiles.json
